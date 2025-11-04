@@ -1,0 +1,17 @@
+<mat-toolbar color="primary" class="topbar" [class.menu-open]="menuOpen">
+  <button mat-icon-button (click)="toggleMenu()" aria-label="Toggle menu">
+    <mat-icon>menu</mat-icon>
+  </button>
+  <span class="topbar-title">ParentAI</span>
+  <nav class="topnav">
+    <a mat-button routerLink="/" routerLinkActive="active" (click)="closeMenuOnMobile()">דשבורד</a>
+    <a mat-button routerLink="/agent" routerLinkActive="active" (click)="closeMenuOnMobile()">סוכן AI</a>
+    <a mat-button routerLink="/articles" routerLinkActive="active" (click)="closeMenuOnMobile()">מאמרים</a>
+    <a mat-button routerLink="/history" routerLinkActive="active" (click)="closeMenuOnMobile()">היסטוריה</a>
+  </nav>
+</mat-toolbar>
+<div class="app-shell top-layout">
+  <main class="main">
+    <router-outlet></router-outlet>
+  </main>
+</div>
